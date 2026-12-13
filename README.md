@@ -69,24 +69,30 @@ An Item-Based Collaborative Filtering approach was implemented.
 
 ## ▶️ Run the Project Locally
 
-Clone the repository:
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/pravalikabarepu/shopper_spectrum.git
+```
+
+**2. Navigate to the project folder**
+
+```bash
 cd shopper_spectrum
 ```
 
-Install dependencies:
+**3. Install dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the Streamlit application:
+**4. Run the Streamlit application**
 
 ```bash
 streamlit run app.py
 ```
+
 
 ## 📌 Project Features
 - Interactive customer segmentation.
